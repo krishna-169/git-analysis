@@ -1,11 +1,12 @@
 {
     "version": 2,
-    "public": true,
-    "routes": [
+    "builds": [
         {
-            "src": "/",
-            "dest": "/index.html"
-        },
+            "src": "index.html",
+            "use": "@vercel/static"
+        }
+    ],
+    "routes": [
         {
             "src": "/(.*)",
             "dest": "/index.html"
